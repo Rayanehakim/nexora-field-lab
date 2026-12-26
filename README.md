@@ -3,6 +3,8 @@
 **Project lead: Rayane Hakim**  
 [Open the live demo](https://nexora-terrain-lab.savoryfeast9.chatgpt.site)
 
+![Field Lab rover mission and terrain preview](share.png)
+
 Echo Void Atlas started as a team project at NASA Space Apps. For this independent follow-up, I wanted to answer a smaller question: **if we keep the same ground and change the map resolution, do we still get the same result?**
 
 Here’s what surprised me. At a 40 m grid, Erfoud’s sample has the higher 90th-percentile slope. At 80 m, San Pedro de Atacama comes out higher. That doesn’t make one place a better analogue. It means the way we measure can change the result.
